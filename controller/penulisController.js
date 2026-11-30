@@ -14,7 +14,7 @@ async function register(req, res) {
             });
         }
 
-        const existingPenulis = await Penulis.findOne({
+        const existingPenulis = await Penulis.findOne({ 
             where: { email }
         });
 
