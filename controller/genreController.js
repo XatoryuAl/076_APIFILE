@@ -63,7 +63,7 @@ async function update(req, res) {
                 message: "Genre tidak ditemukan."
             });
         }
-
+ 
         await genre.update({
             nama,
             deskripsi
