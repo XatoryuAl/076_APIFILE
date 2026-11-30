@@ -15,7 +15,7 @@ async function getAll(req, res) {
                 },
                 {
                     model: Genre,
-                    as: "genre",
+                    as: "genre", 
                     through: {
                         attributes: []
                     }
