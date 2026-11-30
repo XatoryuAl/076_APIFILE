@@ -6,7 +6,7 @@ module.exports = (sequelize, DataTypes) => {
             autoIncrement: true
         },
         judul: {
-            type: DataTypes.STRING,
+            type: DataTypes.STRING, 
             allowNull: false
         },
         sinopsis: {
